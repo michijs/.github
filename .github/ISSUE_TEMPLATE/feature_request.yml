@@ -64,14 +64,3 @@ body:
       options:
         - label: I am going to implement it and open a pull request following the community guidelines
           required: false
-  - type: checkboxes
-    id: ai-responsibility
-    attributes:
-      label: AI usage & responsibility
-      description: |
-        If AI tools were used to draft, generate, or modify any code, tests, or proposal details, confirm that you reviewed it and take full responsibility for it.
-      options:
-        - label: I used AI (or may have) and take full responsibility for the code, accuracy, and any consequences related to it
-          required: false
-    validations:
-      required: false
