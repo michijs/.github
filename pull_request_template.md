@@ -12,3 +12,4 @@
 - [ ] Breaking change (fix or feature that would cause existing functionality to change)
 - [ ] Trivial change (small fix or feature that doesn't impact functionalities)
 - [ ] Requires change to documentation, which has been updated accordingly
+- [ ] I used AI (or may have) and take full responsibility for the code, accuracy, and any consequences related to it
